@@ -87,7 +87,7 @@ jobs:
             "${{ steps.versions.outputs.latest7 }}" \
             > .check-for-updates.txt
       - name: Send Slack notification
-        uses: codedsolar/slack-action@7747edbf087b4facb2726870a34a1f174314b5ae # v1.5.0
+        uses: codedsolar/slack-action@53f56aa15b82a737f7899f7300711c0a975f7c1d # v1.5.1
         if: ${{ steps.compare.outputs.has-updates == 'true' }}
         with:
           fields: |
